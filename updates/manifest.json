@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "channel": "stable",
+  "launcher": {
+    "version": "1.1.6",
+    "platform": "windows-x64",
+    "installer_url": "",
+    "sha256": ""
+  },
+  "policy": {
+    "require_https": true,
+    "require_sha256_for_direct_downloads": true
+  }
+}
