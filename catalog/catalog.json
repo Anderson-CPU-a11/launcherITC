@@ -1,9 +1,25 @@
 
 {
   "schema_version": 1,
-  "catalog_version": "1.0.0",
+  "catalog_version": "1.0.1",
   "project": "ITC CLOUD",
   "organization": "Imperium Truckers Corporation",
   "updated_at": "2026-12-04T00:00:00Z",
-  "mods": []
+  "mods": [
+    {
+      "id": "itc-pack-luces",
+      "name": "ITC PACK LUCES",
+      "creator": "SERVER 128",
+      "game": "ATS",
+      "version": "1.0",
+      "source": "github_release",
+      "release_tag": "itc-pack-luces-v1.0",
+      "file_name": "ITC_PACK_LUCES_SERVER_128.rar",
+      "download_url": "https://github.com/Anderson-CPU-a11/launcherITC/releases/download/itc-pack-luces-v1.0/ITC_PACK_LUCES_SERVER_128.rar",
+      "archive_format": "rar",
+      "extract": true,
+      "sha256": "CCE51A5ED5FE274B8A2D4EE0752F0FD1C800A137D27E77DA6E1E7F639DB286CD",
+      "status": "available"
+    }
+  ]
 }
